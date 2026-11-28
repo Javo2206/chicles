@@ -1,0 +1,65 @@
+<html>
+    <head>
+        <title>BACHESCAN</title>
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet"href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css">
+    </head>
+    <body>
+    <header>
+        <h1>BACHESCAN</h1>
+            <p>Sistema de reporte de baches</p>
+            <p>Reporta problemasen las calles para mejorar la ciudad</p>
+    </header>
+    <div class="container">
+       <div class="estadistica">
+        <h2 id="totalReportes">0</h2>
+        <p>Reportes totales</p>
+       </div>
+       <div class="estadistica">
+        <h2 id="reportesAltos">0</h2>
+        <p>Prioridad alta</p>
+       </div>
+       <div class="estadistica">
+        <h2 id="reportesBajos">0</h2>
+        <p>Prioridad baja</p>
+       </div>
+       <div class="contenido">
+        <div class="card">
+            <h2 id="Reportar un bache"></h2>
+            <form id="formulario">
+                <label for="calle">Nombre de la calle</label>
+                <input type="text" id="calle" placeholder="Ej.Av Juarez" required>
+                <label for="descripcion">Descripcion del problema</label>
+                <textarea id="descripcion" placeholder="Describe el bache" required></textarea>
+                <label for="prioridad">Nivel de prioridad</label>
+                <select id="prioridad" required>
+                    <option value="">Selecciona una prioridad</option>
+                    <option value="Baja">Prioridad baja</option>
+                    <option value="Media">Prioridad media</option>
+                    <option value="Alta">Prioridad alta</option>
+                </select>
+                 <label for="foto">Fotografia del bache</label>
+                    <input type="file" id="foto" accept="image/*">
+                    <button type="submit" class="btn-enviar">Registrar reporte</button>
+            </form>
+        </div>
+        <div class="card">
+            <h2>Mapa de reportes</h2>
+            <p class="instruccion">Haz click en el mapa para seleccionar la ubicacion del bache.</p>
+            <div id="map"></div>
+        </div>
+        <div class="card reportes">
+            <h2>Reportes recientes</h2>
+            <div id="listaReportes">
+                <p>No hay reportes</p>
+            </div>
+        </div>
+       </div>
+       <footer>
+        <p>BACHESCAN - Sistema de reporte de baches</p>
+        <p>Proyecto escolar</p>
+       </footer>
+      <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+      <script src="Java.js"></script>
+    </body>
+</html>
